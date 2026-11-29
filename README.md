@@ -211,6 +211,9 @@ class Solution:
 *Time complexity: $O(n^2)$*
 *Space complexity: $O(n^2)$*
 
+# Номер 7
+## Тема: Множества + словари
+
 13. Contains Duplicate II
 ```python
 class Solution:
@@ -251,6 +254,9 @@ class Solution:
 *Time complexity: $O(n+m)$*
 *Space complexity: $O(1)$*
 
+# Номер 8
+## Тема: Продвинутые словари
+
 15. Group Anagrams
 ```python
 from collections import defaultdict
@@ -284,6 +290,9 @@ class Solution:
 
 *Time complexity: $O(nlogn)$*
 *Space complexity: $O(n)$*
+
+# Номер 9
+## Тема: Комбинация структур
 
 17. Longest Consecutive Sequence
 ```python
@@ -330,6 +339,9 @@ class Solution:
 
 *Time complexity: $O(n)$*
 *Space complexity: $O(n)$*
+
+# Номер 10
+## Тема: Финальный день: функции + множества + логика
 
 19. 3Sum
 ```python
